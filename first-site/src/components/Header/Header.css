@@ -1,0 +1,343 @@
+.logout-button {
+  margin-right: 10px;
+  padding: 8px 16px;
+  background-color: #9E8279;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color 0.2s;
+  color: white;
+  font-size: 15px;
+}
+
+.logout-button:hover {
+  background-color: #FDBF6E;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  background-color: #65483D;
+  padding: 15px 25px;
+}
+
+.header-nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 1700px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.block-header-left h1 {
+  padding-bottom: 5px;
+  color: beige;
+}
+
+.menu-button {
+  cursor: pointer;
+  color: white;
+  font-weight: 500;
+}
+
+.menu-button:hover {
+  background: transparent;
+  color: #FDBF6E;
+}
+
+.block-header-left {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.list-header-left {
+  display: flex;
+  gap: 30px;
+  align-items: center;
+}
+
+.list-header-right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding-left: 20px;
+}
+
+.menu-button a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.menu-button a:hover {
+  color: #FDBF6E;
+}
+
+.menu-button kbd {
+  background: #f1f3f4;
+  border: 1px solid #dadce0;
+  border-radius: 4px;
+  padding: 2px 6px;
+  font-family: 'Courier New', monospace;
+  font-size: 11px;
+  font-weight: 600;
+  color: #5f6368;
+  margin-left: 6px;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+}
+
+.menu-button kbd.hotkey-hint {
+  opacity: 0;
+  transition: opacity 0.2s ease;
+}
+
+.menu-button:hover kbd.hotkey-hint {
+  opacity: 1;
+}
+
+@media (min-width: 1400px) {
+  header {
+    padding: 18px 30px;
+    gap: 16px;
+  }
+  
+  .header-nav {
+    gap: 20px;
+  }
+  
+  .block-header-left {
+    gap: 36px;
+  }
+  
+  .list-header-left {
+    gap: 36px;
+  }
+  
+  .list-header-right {
+    gap: 24px;
+  }
+  
+  .block-header-left h1 {
+    font-size: 28px;
+  }
+  
+  .menu-button {
+    font-size: 18px;
+  }
+  
+  .logout-button {
+    padding: 10px 20px;
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 1199px) {
+  .header-nav {
+    gap: 16px;
+  }
+}
+
+@media (max-width: 1024px) {
+  header {
+    padding: 14px 22px;
+    gap: 10px;
+  }
+  
+  .header-nav {
+    gap: 14px;
+  }
+  
+  .block-header-left {
+    gap: 24px;
+  }
+  
+  .list-header-left {
+    gap: 24px;
+  }
+  
+  .list-header-right {
+    gap: 16px;
+  }
+  
+  .block-header-left h1 {
+    font-size: 24px;
+  }
+  
+  .menu-button {
+    font-size: 16px;
+  }
+  
+  .logout-button {
+    padding: 7px 14px;
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 768px) {
+  header {
+    padding: 10px 16px;
+    gap: 8px;
+  }
+  
+  .header-nav {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 15px;
+  }
+  
+  .block-header-left {
+    gap: 15px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  
+  .list-header-left {
+    gap: 15px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  
+  .list-header-right {
+    padding-left: 0;
+    gap: 15px;
+    justify-content: center;
+  }
+  
+  .block-header-left h1 {
+    font-size: 20px;
+  }
+  
+  .menu-button {
+    font-size: 14px;
+  }
+  
+  .logout-button {
+    padding: 6px 12px;
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 576px) {
+  header {
+    padding: 8px 12px;
+    gap: 6px;
+  }
+  
+  .header-nav {
+    gap: 12px;
+  }
+  
+  .block-header-left {
+    gap: 12px;
+  }
+  
+  .list-header-left {
+    gap: 12px;
+  }
+  
+  .list-header-right {
+    gap: 12px;
+  }
+  
+  .block-header-left h1 {
+    font-size: 18px;
+  }
+  
+  .menu-button {
+    font-size: 13px;
+  }
+  
+  .logout-button {
+    padding: 5px 10px;
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 480px) {
+  header {
+    padding: 6px 8px;
+    gap: 4px;
+  }
+  
+  .header-nav {
+    gap: 10px;
+  }
+  
+  .block-header-left {
+    gap: 8px;
+  }
+  
+  .list-header-left {
+    gap: 8px;
+  }
+  
+  .list-header-right {
+    gap: 8px;
+  }
+  
+  .block-header-left h1 {
+    font-size: 16px;
+  }
+  
+  .menu-button {
+    font-size: 12px;
+  }
+  
+  .logout-button {
+    padding: 4px 8px;
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 360px) {
+  header {
+    padding: 4px 6px;
+    gap: 3px;
+  }
+  
+  .header-nav {
+    gap: 8px;
+  }
+  
+  .block-header-left {
+    gap: 6px;
+  }
+  
+  .list-header-left {
+    gap: 6px;
+  }
+  
+  .list-header-right {
+    gap: 6px;
+  }
+  
+  .block-header-left h1 {
+    font-size: 14px;
+  }
+  
+  .menu-button {
+    font-size: 11px;
+  }
+  
+  .logout-button {
+    padding: 3px 6px;
+    font-size: 11px;
+  }
+}
+
+@media (max-width: 320px) {
+  .list-header-left,
+  .list-header-right {
+    flex-direction: column;
+    gap: 8px;
+  }
+  
+  .logout-button {
+    width: 100%;
+    margin-right: 0;
+  }
+}

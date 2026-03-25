@@ -1,0 +1,108 @@
+stages:
+  - validate
+  - lint
+  - test
+  - artifact
+
+variables:
+  NODE_VERSION: "20"
+
+
+lint-check-backend:
+  stage: validate
+  image: node:${NODE_VERSION}-alpine
+  script:
+    - echo "=== Проверка линтером backend ==="
+    - cd backend
+    - npm ci
+    - npx eslint .
+
+validate-backend:
+  stage: validate
+  image: node:${NODE_VERSION}-alpine
+  before_script:
+    - cd backend
+    - npm ci
+  script:
+    - echo "Проверка backend"
+    - node -c server.js
+    - node -e "require('./server.js'); process.exit(0)"
+
+validate-frontend-build:
+  stage: validate
+  image: node:${NODE_VERSION}-alpine
+  before_script:
+    - cd first-site
+    - npm ci
+  script:
+    - echo "Проверка сборки frontend (React)..."
+    - CI=false npm run build
+  artifacts:
+    when: on_success
+    paths:
+      - first-site/build/asset-manifest.json
+    expire_in: 1 week
+
+
+lint-backend:
+  stage: lint
+  image: node:${NODE_VERSION}-alpine
+  before_script:
+    - mkdir -p reports
+    - cd backend
+    - npm ci
+  script:
+    - echo "Линтинг backend (ESLint)..."
+    - npx eslint . --format junit --output-file ../reports/backend-eslint.xml
+  artifacts:
+    when: on_success
+    paths:
+      - reports/backend-eslint.xml
+    expire_in: 1 week
+
+lint-frontend:
+  stage: lint
+  image: node:${NODE_VERSION}-alpine
+  before_script:
+    - mkdir -p reports
+    - cd first-site
+    - npm ci
+  script:
+    - echo "Линтинг frontend (ESLint)..."
+    - npx eslint src --ext .js,.jsx --format junit --output-file ../reports/frontend-eslint.xml
+  artifacts:
+    when: on_success
+    paths:
+      - reports/frontend-eslint.xml
+    expire_in: 1 week
+
+test-backend:
+  stage: test
+  image: node:${NODE_VERSION}-alpine
+  before_script:
+    - cd backend
+    - npm ci
+  script:
+    - echo "Запуск unit-тестов backend (Jest)..."
+    - npx jest --runTestsByPath __tests__/unit/features/users/users.registration.test.js __tests__/unit/features/users/users.auth.test.js __tests__/unit/features/products/products.get.test.js __tests__/unit/features/products/products.create.test.js __tests__/unit/features/products/products.update.test.js __tests__/unit/features/products/products.delete.test.js __tests__/unit/features/orders/orders.get.test.js __tests__/unit/features/orders/orders.create.test.js __tests__/unit/middleware/auth.test.js __tests__/unit/utils/auditLogger.test.js __tests__/unit/utils/imagePath.test.js --ci --coverage --coverageReporters=text --coverageReporters=lcov
+  coverage: '/All files[^|]*\|[^|]*\s+([\d\.]+)/'
+
+test-frontend:
+  stage: test
+  image: node:${NODE_VERSION}-alpine
+  before_script:
+    - cd first-site
+    - npm ci
+  script:
+    - echo "Запуск тестов frontend (React)..."
+    - CI=true npm run test -- --watchAll=false --coverage --coverageReporters=text --coverageReporters=lcov --passWithNoTests
+
+
+collect-artifacts:
+  stage: artifact
+  image: alpine:latest
+  script:
+    - echo "Артефакты собираются из предыдущих джоб (paths выше)."
+  dependencies: []
+  rules:
+    - if: $CI_PIPELINE_SOURCE == "merge_request_event"

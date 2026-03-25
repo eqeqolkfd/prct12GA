@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="utf-8"?>
+<testsuites>
+<testsuite package="org.eslint" time="0" tests="1" errors="0" name="C:\Users\Lenovo\shop\backend\__tests__\integration\products.api.test.js">
+<testcase time="0" name="C:\Users\Lenovo\shop\backend\__tests__\integration\products.api.test.js" classname="C:\Users\Lenovo\shop\backend\__tests__\integration\products.api.test" />
+</testsuite>
+<testsuite package="org.eslint" time="0" tests="1" errors="0" name="C:\Users\Lenovo\shop\backend\__tests__\unit\features\orders\orders.create.test.js">
+<testcase time="0" name="C:\Users\Lenovo\shop\backend\__tests__\unit\features\orders\orders.create.test.js" classname="C:\Users\Lenovo\shop\backend\__tests__\unit\features\orders\orders.create.test" />
+</testsuite>
+<testsuite package="org.eslint" time="0" tests="1" errors="0" name="C:\Users\Lenovo\shop\backend\__tests__\unit\features\orders\orders.get.test.js">
+<testcase time="0" name="C:\Users\Lenovo\shop\backend\__tests__\unit\features\orders\orders.get.test.js" classname="C:\Users\Lenovo\shop\backend\__tests__\unit\features\orders\orders.get.test" />
+</testsuite>
+<testsuite package="org.eslint" time="0" tests="1" errors="0" name="C:\Users\Lenovo\shop\backend\__tests__\unit\features\products\products.create.test.js">
+<testcase time="0" name="C:\Users\Lenovo\shop\backend\__tests__\unit\features\products\products.create.test.js" classname="C:\Users\Lenovo\shop\backend\__tests__\unit\features\products\products.create.test" />
+</testsuite>
+<testsuite package="org.eslint" time="0" tests="1" errors="0" name="C:\Users\Lenovo\shop\backend\__tests__\unit\features\products\products.delete.test.js">
+<testcase time="0" name="C:\Users\Lenovo\shop\backend\__tests__\unit\features\products\products.delete.test.js" classname="C:\Users\Lenovo\shop\backend\__tests__\unit\features\products\products.delete.test" />
+</testsuite>
+<testsuite package="org.eslint" time="0" tests="1" errors="0" name="C:\Users\Lenovo\shop\backend\__tests__\unit\features\products\products.get.test.js">
+<testcase time="0" name="C:\Users\Lenovo\shop\backend\__tests__\unit\features\products\products.get.test.js" classname="C:\Users\Lenovo\shop\backend\__tests__\unit\features\products\products.get.test" />
+</testsuite>
+<testsuite package="org.eslint" time="0" tests="1" errors="0" name="C:\Users\Lenovo\shop\backend\__tests__\unit\features\products\products.update.test.js">
+<testcase time="0" name="C:\Users\Lenovo\shop\backend\__tests__\unit\features\products\products.update.test.js" classname="C:\Users\Lenovo\shop\backend\__tests__\unit\features\products\products.update.test" />
+</testsuite>
+<testsuite package="org.eslint" time="0" tests="1" errors="0" name="C:\Users\Lenovo\shop\backend\__tests__\unit\features\users\users.auth.test.js">
+<testcase time="0" name="C:\Users\Lenovo\shop\backend\__tests__\unit\features\users\users.auth.test.js" classname="C:\Users\Lenovo\shop\backend\__tests__\unit\features\users\users.auth.test" />
+</testsuite>
+<testsuite package="org.eslint" time="0" tests="1" errors="0" name="C:\Users\Lenovo\shop\backend\__tests__\unit\features\users\users.profile.test.js">
+<testcase time="0" name="C:\Users\Lenovo\shop\backend\__tests__\unit\features\users\users.profile.test.js" classname="C:\Users\Lenovo\shop\backend\__tests__\unit\features\users\users.profile.test" />
+</testsuite>
+<testsuite package="org.eslint" time="0" tests="1" errors="0" name="C:\Users\Lenovo\shop\backend\__tests__\unit\features\users\users.registration.test.js">
+<testcase time="0" name="C:\Users\Lenovo\shop\backend\__tests__\unit\features\users\users.registration.test.js" classname="C:\Users\Lenovo\shop\backend\__tests__\unit\features\users\users.registration.test" />
+</testsuite>
+<testsuite package="org.eslint" time="0" tests="1" errors="0" name="C:\Users\Lenovo\shop\backend\__tests__\unit\features\users\users.roles.test.js">
+<testcase time="0" name="C:\Users\Lenovo\shop\backend\__tests__\unit\features\users\users.roles.test.js" classname="C:\Users\Lenovo\shop\backend\__tests__\unit\features\users\users.roles.test" />
+</testsuite>
+<testsuite package="org.eslint" time="0" tests="1" errors="0" name="C:\Users\Lenovo\shop\backend\__tests__\unit\middleware\auth.test.js">
+<testcase time="0" name="C:\Users\Lenovo\shop\backend\__tests__\unit\middleware\auth.test.js" classname="C:\Users\Lenovo\shop\backend\__tests__\unit\middleware\auth.test" />
+</testsuite>
+<testsuite package="org.eslint" time="0" tests="1" errors="0" name="C:\Users\Lenovo\shop\backend\__tests__\unit\utils\auditLogger.test.js">
+<testcase time="0" name="C:\Users\Lenovo\shop\backend\__tests__\unit\utils\auditLogger.test.js" classname="C:\Users\Lenovo\shop\backend\__tests__\unit\utils\auditLogger.test" />
+</testsuite>
+<testsuite package="org.eslint" time="0" tests="1" errors="0" name="C:\Users\Lenovo\shop\backend\__tests__\unit\utils\imagePath.test.js">
+<testcase time="0" name="C:\Users\Lenovo\shop\backend\__tests__\unit\utils\imagePath.test.js" classname="C:\Users\Lenovo\shop\backend\__tests__\unit\utils\imagePath.test" />
+</testsuite>
+<testsuite package="org.eslint" time="0" tests="1" errors="0" name="C:\Users\Lenovo\shop\backend\coverage\lcov-report\block-navigation.js">
+<testcase time="0" name="C:\Users\Lenovo\shop\backend\coverage\lcov-report\block-navigation.js" classname="C:\Users\Lenovo\shop\backend\coverage\lcov-report\block-navigation" />
+</testsuite>
+<testsuite package="org.eslint" time="0" tests="1" errors="0" name="C:\Users\Lenovo\shop\backend\coverage\lcov-report\prettify.js">
+<testcase time="0" name="C:\Users\Lenovo\shop\backend\coverage\lcov-report\prettify.js" classname="C:\Users\Lenovo\shop\backend\coverage\lcov-report\prettify" />
+</testsuite>
+<testsuite package="org.eslint" time="0" tests="1" errors="0" name="C:\Users\Lenovo\shop\backend\coverage\lcov-report\sorter.js">
+<testcase time="0" name="C:\Users\Lenovo\shop\backend\coverage\lcov-report\sorter.js" classname="C:\Users\Lenovo\shop\backend\coverage\lcov-report\sorter" />
+</testsuite>
+<testsuite package="org.eslint" time="0" tests="1" errors="0" name="C:\Users\Lenovo\shop\backend\db.js">
+<testcase time="0" name="C:\Users\Lenovo\shop\backend\db.js" classname="C:\Users\Lenovo\shop\backend\db" />
+</testsuite>
+<testsuite package="org.eslint" time="0" tests="1" errors="0" name="C:\Users\Lenovo\shop\backend\eslint.config.mjs">
+<testcase time="0" name="C:\Users\Lenovo\shop\backend\eslint.config.mjs" classname="C:\Users\Lenovo\shop\backend\eslint.config" />
+</testsuite>
+<testsuite package="org.eslint" time="0" tests="1" errors="0" name="C:\Users\Lenovo\shop\backend\features\audit\audit.repository.js">
+<testcase time="0" name="C:\Users\Lenovo\shop\backend\features\audit\audit.repository.js" classname="C:\Users\Lenovo\shop\backend\features\audit\audit.repository" />
+</testsuite>
+<testsuite package="org.eslint" time="0" tests="1" errors="0" name="C:\Users\Lenovo\shop\backend\features\audit\audit.routes.js">
+<testcase time="0" name="C:\Users\Lenovo\shop\backend\features\audit\audit.routes.js" classname="C:\Users\Lenovo\shop\backend\features\audit\audit.routes" />
+</testsuite>
+<testsuite package="org.eslint" time="0" tests="1" errors="0" name="C:\Users\Lenovo\shop\backend\features\audit\audit.service.js">
+<testcase time="0" name="C:\Users\Lenovo\shop\backend\features\audit\audit.service.js" classname="C:\Users\Lenovo\shop\backend\features\audit\audit.service" />
+</testsuite>
+<testsuite package="org.eslint" time="0" tests="1" errors="0" name="C:\Users\Lenovo\shop\backend\features\backup\backup.routes.js">
+<testcase time="0" name="C:\Users\Lenovo\shop\backend\features\backup\backup.routes.js" classname="C:\Users\Lenovo\shop\backend\features\backup\backup.routes" />
+</testsuite>
+<testsuite package="org.eslint" time="0" tests="1" errors="0" name="C:\Users\Lenovo\shop\backend\features\backup\backup.service.js">
+<testcase time="0" name="C:\Users\Lenovo\shop\backend\features\backup\backup.service.js" classname="C:\Users\Lenovo\shop\backend\features\backup\backup.service" />
+</testsuite>
+<testsuite package="org.eslint" time="0" tests="1" errors="0" name="C:\Users\Lenovo\shop\backend\features\cart\cart.repository.js">
+<testcase time="0" name="C:\Users\Lenovo\shop\backend\features\cart\cart.repository.js" classname="C:\Users\Lenovo\shop\backend\features\cart\cart.repository" />
+</testsuite>
+<testsuite package="org.eslint" time="0" tests="1" errors="0" name="C:\Users\Lenovo\shop\backend\features\cart\cart.routes.js">
+<testcase time="0" name="C:\Users\Lenovo\shop\backend\features\cart\cart.routes.js" classname="C:\Users\Lenovo\shop\backend\features\cart\cart.routes" />
+</testsuite>
+<testsuite package="org.eslint" time="0" tests="1" errors="0" name="C:\Users\Lenovo\shop\backend\features\cart\cart.service.js">
+<testcase time="0" name="C:\Users\Lenovo\shop\backend\features\cart\cart.service.js" classname="C:\Users\Lenovo\shop\backend\features\cart\cart.service" />
+</testsuite>
+<testsuite package="org.eslint" time="0" tests="1" errors="0" name="C:\Users\Lenovo\shop\backend\features\categories\categories.repository.js">
+<testcase time="0" name="C:\Users\Lenovo\shop\backend\features\categories\categories.repository.js" classname="C:\Users\Lenovo\shop\backend\features\categories\categories.repository" />
+</testsuite>
+<testsuite package="org.eslint" time="0" tests="1" errors="0" name="C:\Users\Lenovo\shop\backend\features\categories\categories.routes.js">
+<testcase time="0" name="C:\Users\Lenovo\shop\backend\features\categories\categories.routes.js" classname="C:\Users\Lenovo\shop\backend\features\categories\categories.routes" />
+</testsuite>
+<testsuite package="org.eslint" time="0" tests="1" errors="0" name="C:\Users\Lenovo\shop\backend\features\categories\categories.service.js">
+<testcase time="0" name="C:\Users\Lenovo\shop\backend\features\categories\categories.service.js" classname="C:\Users\Lenovo\shop\backend\features\categories\categories.service" />
+</testsuite>
+<testsuite package="org.eslint" time="0" tests="1" errors="0" name="C:\Users\Lenovo\shop\backend\features\manufacturers\manufacturers.repository.js">
+<testcase time="0" name="C:\Users\Lenovo\shop\backend\features\manufacturers\manufacturers.repository.js" classname="C:\Users\Lenovo\shop\backend\features\manufacturers\manufacturers.repository" />
+</testsuite>
+<testsuite package="org.eslint" time="0" tests="1" errors="0" name="C:\Users\Lenovo\shop\backend\features\manufacturers\manufacturers.routes.js">
+<testcase time="0" name="C:\Users\Lenovo\shop\backend\features\manufacturers\manufacturers.routes.js" classname="C:\Users\Lenovo\shop\backend\features\manufacturers\manufacturers.routes" />
+</testsuite>
+<testsuite package="org.eslint" time="0" tests="1" errors="0" name="C:\Users\Lenovo\shop\backend\features\manufacturers\manufacturers.service.js">
+<testcase time="0" name="C:\Users\Lenovo\shop\backend\features\manufacturers\manufacturers.service.js" classname="C:\Users\Lenovo\shop\backend\features\manufacturers\manufacturers.service" />
+</testsuite>
+<testsuite package="org.eslint" time="0" tests="1" errors="0" name="C:\Users\Lenovo\shop\backend\features\orders\orders.repository.js">
+<testcase time="0" name="C:\Users\Lenovo\shop\backend\features\orders\orders.repository.js" classname="C:\Users\Lenovo\shop\backend\features\orders\orders.repository" />
+</testsuite>
+<testsuite package="org.eslint" time="0" tests="1" errors="0" name="C:\Users\Lenovo\shop\backend\features\orders\orders.routes.js">
+<testcase time="0" name="C:\Users\Lenovo\shop\backend\features\orders\orders.routes.js" classname="C:\Users\Lenovo\shop\backend\features\orders\orders.routes" />
+</testsuite>
+<testsuite package="org.eslint" time="0" tests="1" errors="0" name="C:\Users\Lenovo\shop\backend\features\orders\orders.service.js">
+<testcase time="0" name="C:\Users\Lenovo\shop\backend\features\orders\orders.service.js" classname="C:\Users\Lenovo\shop\backend\features\orders\orders.service" />
+</testsuite>
+<testsuite package="org.eslint" time="0" tests="1" errors="0" name="C:\Users\Lenovo\shop\backend\features\payments\payments.repository.js">
+<testcase time="0" name="C:\Users\Lenovo\shop\backend\features\payments\payments.repository.js" classname="C:\Users\Lenovo\shop\backend\features\payments\payments.repository" />
+</testsuite>
+<testsuite package="org.eslint" time="0" tests="1" errors="0" name="C:\Users\Lenovo\shop\backend\features\payments\payments.routes.js">
+<testcase time="0" name="C:\Users\Lenovo\shop\backend\features\payments\payments.routes.js" classname="C:\Users\Lenovo\shop\backend\features\payments\payments.routes" />
+</testsuite>
+<testsuite package="org.eslint" time="0" tests="1" errors="0" name="C:\Users\Lenovo\shop\backend\features\payments\payments.service.js">
+<testcase time="0" name="C:\Users\Lenovo\shop\backend\features\payments\payments.service.js" classname="C:\Users\Lenovo\shop\backend\features\payments\payments.service" />
+</testsuite>
+<testsuite package="org.eslint" time="0" tests="1" errors="0" name="C:\Users\Lenovo\shop\backend\features\products\products.repository.js">
+<testcase time="0" name="C:\Users\Lenovo\shop\backend\features\products\products.repository.js" classname="C:\Users\Lenovo\shop\backend\features\products\products.repository" />
+</testsuite>
+<testsuite package="org.eslint" time="0" tests="1" errors="0" name="C:\Users\Lenovo\shop\backend\features\products\products.routes.js">
+<testcase time="0" name="C:\Users\Lenovo\shop\backend\features\products\products.routes.js" classname="C:\Users\Lenovo\shop\backend\features\products\products.routes" />
+</testsuite>
+<testsuite package="org.eslint" time="0" tests="1" errors="0" name="C:\Users\Lenovo\shop\backend\features\products\products.service.js">
+<testcase time="0" name="C:\Users\Lenovo\shop\backend\features\products\products.service.js" classname="C:\Users\Lenovo\shop\backend\features\products\products.service" />
+</testsuite>
+<testsuite package="org.eslint" time="0" tests="1" errors="0" name="C:\Users\Lenovo\shop\backend\features\upload\upload.routes.js">
+<testcase time="0" name="C:\Users\Lenovo\shop\backend\features\upload\upload.routes.js" classname="C:\Users\Lenovo\shop\backend\features\upload\upload.routes" />
+</testsuite>
+<testsuite package="org.eslint" time="0" tests="1" errors="0" name="C:\Users\Lenovo\shop\backend\features\users\users.repository.js">
+<testcase time="0" name="C:\Users\Lenovo\shop\backend\features\users\users.repository.js" classname="C:\Users\Lenovo\shop\backend\features\users\users.repository" />
+</testsuite>
+<testsuite package="org.eslint" time="0" tests="1" errors="0" name="C:\Users\Lenovo\shop\backend\features\users\users.routes.js">
+<testcase time="0" name="C:\Users\Lenovo\shop\backend\features\users\users.routes.js" classname="C:\Users\Lenovo\shop\backend\features\users\users.routes" />
+</testsuite>
+<testsuite package="org.eslint" time="0" tests="1" errors="0" name="C:\Users\Lenovo\shop\backend\features\users\users.service.js">
+<testcase time="0" name="C:\Users\Lenovo\shop\backend\features\users\users.service.js" classname="C:\Users\Lenovo\shop\backend\features\users\users.service" />
+</testsuite>
+<testsuite package="org.eslint" time="0" tests="1" errors="0" name="C:\Users\Lenovo\shop\backend\influxService.js">
+<testcase time="0" name="C:\Users\Lenovo\shop\backend\influxService.js" classname="C:\Users\Lenovo\shop\backend\influxService" />
+</testsuite>
+<testsuite package="org.eslint" time="0" tests="1" errors="0" name="C:\Users\Lenovo\shop\backend\jest.config.js">
+<testcase time="0" name="C:\Users\Lenovo\shop\backend\jest.config.js" classname="C:\Users\Lenovo\shop\backend\jest.config" />
+</testsuite>
+<testsuite package="org.eslint" time="0" tests="1" errors="0" name="C:\Users\Lenovo\shop\backend\jest.setup.js">
+<testcase time="0" name="C:\Users\Lenovo\shop\backend\jest.setup.js" classname="C:\Users\Lenovo\shop\backend\jest.setup" />
+</testsuite>
+<testsuite package="org.eslint" time="0" tests="1" errors="0" name="C:\Users\Lenovo\shop\backend\middleware\auth.js">
+<testcase time="0" name="C:\Users\Lenovo\shop\backend\middleware\auth.js" classname="C:\Users\Lenovo\shop\backend\middleware\auth" />
+</testsuite>
+<testsuite package="org.eslint" time="0" tests="1" errors="0" name="C:\Users\Lenovo\shop\backend\server.js">
+<testcase time="0" name="C:\Users\Lenovo\shop\backend\server.js" classname="C:\Users\Lenovo\shop\backend\server" />
+</testsuite>
+<testsuite package="org.eslint" time="0" tests="1" errors="0" name="C:\Users\Lenovo\shop\backend\utils\auditLogger.js">
+<testcase time="0" name="C:\Users\Lenovo\shop\backend\utils\auditLogger.js" classname="C:\Users\Lenovo\shop\backend\utils\auditLogger" />
+</testsuite>
+<testsuite package="org.eslint" time="0" tests="1" errors="0" name="C:\Users\Lenovo\shop\backend\utils\imagePath.js">
+<testcase time="0" name="C:\Users\Lenovo\shop\backend\utils\imagePath.js" classname="C:\Users\Lenovo\shop\backend\utils\imagePath" />
+</testsuite>
+<testsuite package="org.eslint" time="0" tests="1" errors="0" name="C:\Users\Lenovo\shop\backend\utils\metrics.js">
+<testcase time="0" name="C:\Users\Lenovo\shop\backend\utils\metrics.js" classname="C:\Users\Lenovo\shop\backend\utils\metrics" />
+</testsuite>
+</testsuites>
